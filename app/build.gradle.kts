@@ -96,8 +96,8 @@ ksp {
 configurations.all {
     resolutionStrategy {
         // Core / Activity / Lifecycle: compileSdk 35 uyumlu son sürümler
-        force("androidx.core:core:1.15.0")
-        force("androidx.core:core-ktx:1.15.0")
+        force("androidx.core:core:1.20.0")
+        force("androidx.core:core-ktx:1.20.0")
         force("androidx.activity:activity:1.9.3")
         force("androidx.activity:activity-ktx:1.9.3")
         force("androidx.activity:activity-compose:1.9.3")
@@ -110,27 +110,27 @@ configurations.all {
         force("androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7")
 
         // Navigation: 2.8.5 hattı compileSdk 35 uyumlu
-        force("androidx.navigation:navigation-common:2.8.5")
-        force("androidx.navigation:navigation-common-ktx:2.8.5")
-        force("androidx.navigation:navigation-runtime:2.8.5")
-        force("androidx.navigation:navigation-runtime-ktx:2.8.5")
-        force("androidx.navigation:navigation-compose:2.8.5")
-        force("androidx.navigation:navigation-compose-android:2.8.5")
+        force("androidx.navigation:navigation-common:2.10.2")
+        force("androidx.navigation:navigation-common-ktx:2.10.2")
+        force("androidx.navigation:navigation-runtime:2.10.2")
+        force("androidx.navigation:navigation-runtime-ktx:2.10.2")
+        force("androidx.navigation:navigation-compose:2.10.2")
+        force("androidx.navigation:navigation-compose-android:2.10.2")
 
         // navigationevent: 1.2.0 compileSdk 36 ister; 1.0.0 hattına sabitle
-        force("androidx.navigationevent:navigationevent:1.0.0")
-        force("androidx.navigationevent:navigationevent-android:1.0.0")
-        force("androidx.navigationevent:navigationevent-compose:1.0.0")
-        force("androidx.navigationevent:navigationevent-compose-android:1.0.0")
+        force("androidx.navigationevent:navigationevent:1.2.0")
+        force("androidx.navigationevent:navigationevent-android:1.2.0")
+        force("androidx.navigationevent:navigationevent-compose:1.2.0")
+        force("androidx.navigationevent:navigationevent-compose-android:1.2.0")
 
         // Hilt Navigation Compose: 1.4.0 compileSdk 37 ister; 1.2.0 hattına sabitle
-        force("androidx.hilt:hilt-navigation:1.2.0")
-        force("androidx.hilt:hilt-navigation-compose:1.2.0")
-        force("androidx.hilt:hilt-lifecycle-viewmodel:1.2.0")
-        force("androidx.hilt:hilt-lifecycle-viewmodel-compose:1.2.0")
-        force("androidx.hilt:hilt-common:1.2.0")
-        force("androidx.hilt:hilt-work:1.2.0")
-        force("androidx.hilt:hilt-compiler:1.2.0")
+        force("androidx.hilt:hilt-navigation:1.4.0")
+        force("androidx.hilt:hilt-navigation-compose:1.4.0")
+        force("androidx.hilt:hilt-lifecycle-viewmodel:1.4.0")
+        force("androidx.hilt:hilt-lifecycle-viewmodel-compose:1.4.0")
+        force("androidx.hilt:hilt-common:1.4.0")
+        force("androidx.hilt:hilt-work:1.4.0")
+        force("androidx.hilt:hilt-compiler:1.4.0")
     }
 }
 
